@@ -1,27 +1,14 @@
 # Homepage content that is data rather than layout.
 
 # ---------------------------------------------------------------------------
-# Recent work. Three case studies, in display order (the Development
-# Authority landfill model leads), with plain-language headlines and summaries
-# that override the study's own on the homepage card only. The case study
-# pages keep their detailed titles and technical language.
-# ---------------------------------------------------------------------------
-featured_work:
-  - slug: north-country-landfill-financial-model
-    headline: "A 50-year plan for the landfill that serves the North Country"
-    summary: "We turned a fragile Excel workbook into a planning model the Authority's leadership runs together, in the room."
-  - slug: lewis-county-financial-transparency
-    headline: "Lewis County's budget reports went from five days to real time"
-    summary: "Staff and the public can now see the county's financial picture the moment it changes, built on top of the ERP the county already had."
-  - slug: commercial-food-sanitation-core-business-platform
-    headline: "Six spreadsheets became one system, run from the plant floor"
-    summary: "A global food safety team now schedules and reports out of one connected platform instead of a stack of fragile files."
-
-# ---------------------------------------------------------------------------
-# Audience versions of Recent work. A visitor who answers the homepage prompt
-# (or arrives on an ?audience=public / ?audience=private link) sees these
-# three instead of featured_work above. "Just looking" and first-time
-# visitors see featured_work. Same fields, same rules.
+# Recent work. Three case studies per audience, in display order, with
+# plain-language headlines and summaries that override the study's own on
+# the homepage card only. The case study pages keep their detailed titles
+# and technical language.
+#
+# Visitors who choose "Government or public sector" (or arrive on an
+# ?audience=public link) see featured_work_public. Everyone else, including
+# first-time visitors who have not chosen yet, sees featured_work_private.
 # ---------------------------------------------------------------------------
 featured_work_public:
   - slug: lewis-county-financial-transparency
@@ -47,11 +34,11 @@ featured_work_private:
 
 # ---------------------------------------------------------------------------
 # Homepage capability tiles per audience: six slugs each from
-# _data/capabilities.yml, in display order. A capability in none of these
+# _data/capabilities.yml, in display order. Visitors who have not chosen
+# yet see the private list. A capability in none of these
 # lists stays off the homepage (it is still on what-we-do.html).
 # ---------------------------------------------------------------------------
 capability_tiles:
-  default: [custom-apps, automation, modeling, dashboards, managed-it, assessments]
   public: [foil, automation, grants, custom-apps, dashboards, managed-it]
   private: [custom-apps, automation, modeling, dashboards, managed-it, web]
 
@@ -129,8 +116,8 @@ testimonial:
   organization: "Lewis County"
   town: "Lowville"
 
-# Shown instead of `testimonial` to visitors who chose "Business or
-# nonprofit". Same rules: verbatim from a published case study, and it
+# Shown instead of `testimonial` to business visitors (and to first-time
+# visitors who have not chosen yet). Same rules: verbatim from a published case study, and it
 # renders only with both quote and name set. From
 # _case_studies/commercial-food-sanitation-core-business-platform.md.
 testimonial_private:

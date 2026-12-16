@@ -8,11 +8,11 @@ schema_org: true
 ---
 {%- assign home = site.data.home -%}
 {%- comment -%}
-  Audience versions. The homepage has three: default (first visit, "Just
-  looking", no JavaScript), public, and private. The hero's default is the
-  private (business) version. Elements tagged data-aud
-  show only for the audiences listed, e.g. data-aud="public" or
-  data-aud="default public". Untagged elements show for everyone. The
+  Audience versions. The homepage has two: public and private. A visitor
+  who has not chosen yet (or has no JavaScript, or is a search engine) sees
+  private, the business version. Elements tagged data-aud show only for the
+  audiences listed, e.g. data-aud="public" or data-aud="private". Untagged
+  elements show for everyone. The
   switching itself is CSS on <html data-audience>, set in
   _includes/analytics-head.html before the page paints, and the first-visit
   prompt that asks lives in _includes/audience-prompt.html.
@@ -34,7 +34,7 @@ schema_org: true
                 <p class="home-hero-sub">That's Quantify. We fix the process first, then build the tool.</p>
                 <p class="lead">We think like the people who answer for the budget: where staff hours go, what the auditor will ask, what the board needs to see. Then we build what fixes it, from FOIL and finance reporting to cross-department workflows and IT, and stay to keep it running.</p>
             </div>
-            <div data-aud="default private">
+            <div data-aud="private">
                 <span class="eyebrow">For North Country businesses and nonprofits</span>
                 <h1>Imagine your COO was also your IT guy.</h1>
                 <p class="home-hero-sub">That's Quantify. We fix the process first, then build the tool.</p>
@@ -45,12 +45,10 @@ schema_org: true
         <div class="home-hero-ctas">
             <div class="hero-cta-row">
                 <a href="{{ '/get-started.html' | relative_url }}" class="btn btn-amber">Book a free session</a>
-                <a href="{{ '/case-studies.html' | relative_url }}" class="btn btn-ghost" data-aud="default">See our work</a>
                 <a href="{{ '/case-studies.html' | relative_url }}?sector=public" class="btn btn-ghost" data-aud="public">See our public sector work</a>
                 <a href="{{ '/case-studies.html' | relative_url }}?sector=private" class="btn btn-ghost" data-aud="private">See our business work</a>
             </div>
             <p class="hero-offer">One free hour with us, then a written assessment you keep, whether or not you hire us.</p>
-            <p class="audience-switch" data-aud="default">Tailor this page for: <button type="button" data-set-audience="public">Public sector</button> · <button type="button" data-set-audience="private">Business or nonprofit</button></p>
             <p class="audience-switch" data-aud="public">Showing our public sector version. <button type="button" data-set-audience="private">Switch to business</button></p>
             <p class="audience-switch" data-aud="private">Showing our business version. <button type="button" data-set-audience="public">Switch to public sector</button></p>
         </div>
@@ -70,7 +68,7 @@ schema_org: true
 </section>
 
 <!-- 1b. Proof band: three sourced numbers for the visitor's audience, from
-     _data/home.yml `proof_band`. Nothing for the default audience. -->
+     _data/home.yml `proof_band`. -->
 {%- assign band_auds = "public,private" | split: "," %}
 {%- for aud in band_auds %}
 {%- assign band = home.proof_band[aud] %}
@@ -94,12 +92,12 @@ schema_org: true
 {% include client-logos.html %}
 
 <!-- 2b. Small business services: every published front-door service page
-     (_services/), in `rank` order, for the default and business audiences.
+     (_services/), in `rank` order, for the business audience.
      The public sector version skips it; those visitors want the capability
      menu further down. -->
 {%- assign home_services = site.services | sort: "rank" %}
 {%- if home_services.size > 0 %}
-<section class="section section-tight" data-aud="default private" aria-labelledby="home-services-title">
+<section class="section section-tight" data-aud="private" aria-labelledby="home-services-title">
     <div class="container">
         <div class="section-heading">
             <h2 id="home-services-title">Small business services</h2>
@@ -178,20 +176,13 @@ schema_org: true
         <div class="section-heading">
             <h2>Recent work</h2>
         </div>
-        <div data-aud="default">
-            <p class="lead">Counties, towns, and villages. Authorities and development agencies. School districts and BOCES. Healthcare providers, nonprofits, and the local employers who keep the region running.</p>
-            <nav class="sector-links" aria-label="Browse work by sector">
-                <a class="filter-chip" href="{{ '/case-studies.html' | relative_url }}?sector=public">Public sector work →</a>
-                <a class="filter-chip" href="{{ '/case-studies.html' | relative_url }}?sector=private">Local business work →</a>
-            </nav>
-        </div>
         <p class="lead" data-aud="public">Counties, towns, and villages. Authorities and development agencies. Built for the people who answer to a board and the public.</p>
         <p class="lead" data-aud="private">Trades businesses, food safety teams, community centers, and the local employers who keep the region running.</p>
         {%- assign public_count = site.case_studies | where: "sector", "public" | size %}
         {%- assign private_count = site.case_studies | where: "sector", "private" | size %}
-        {%- assign variants = "default,public,private" | split: "," %}
+        {%- assign variants = "public,private" | split: "," %}
         {%- for aud in variants %}
-        {%- if aud == "public" %}{% assign featured = home.featured_work_public %}{% elsif aud == "private" %}{% assign featured = home.featured_work_private %}{% else %}{% assign featured = home.featured_work %}{% endif %}
+        {%- if aud == "public" %}{% assign featured = home.featured_work_public %}{% else %}{% assign featured = home.featured_work_private %}{% endif %}
         <div class="card-grid case-grid" data-aud="{{ aud }}">
             {%- for item in featured %}
             {%- assign path = "_case_studies/" | append: item.slug | append: ".md" %}
@@ -200,9 +191,6 @@ schema_org: true
             {%- endfor %}
         </div>
         {%- endfor %}
-        <p class="section-footnote u-center" data-aud="default">
-            <a href="{{ '/case-studies.html' | relative_url }}" class="card-link">See all {{ site.case_studies.size }} projects</a>
-        </p>
         <p class="section-footnote u-center" data-aud="public">
             <a href="{{ '/case-studies.html' | relative_url }}?sector=public" class="card-link">See all {{ public_count }} public sector projects</a>
         </p>
@@ -214,7 +202,7 @@ schema_org: true
 
 <!-- 6. Testimonial. Renders nothing until _data/home.yml has a real quote.
      Business visitors get a business client's quote. -->
-{% include testimonial.html aud="default public" %}
+{% include testimonial.html aud="public" %}
 {% include testimonial.html t=home.testimonial_private aud="private" %}
 
 <!-- 6b. FOIL field guide, public audience only. -->
@@ -251,10 +239,6 @@ schema_org: true
 <!-- 8. Closing CTA -->
 <section class="cta-banner">
     <div class="container">
-        <div data-aud="default">
-            <h2>Start with a conversation, not a contract.</h2>
-            <p>Your first session is free: one hour on where the pain is, then a written assessment you keep, whether or not you hire us. If we're the right fit, most clients start with Foundations, a short first engagement that maps how the work runs today and what to fix first.</p>
-        </div>
         <div data-aud="public">
             <h2>Start with a conversation, not an RFP.</h2>
             <p>One free hour with your team, then a written assessment of where to start, yours to keep whether or not you hire us. From there, most counties begin with Foundations, a short first engagement that maps how the work runs today and what to modernize first.</p>

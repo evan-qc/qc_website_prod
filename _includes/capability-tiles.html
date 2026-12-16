@@ -9,8 +9,8 @@
      links. No anchor inside an anchor.
 
      Which tiles show, and in what order, depends on the homepage audience:
-     _data/home.yml `capability_tiles` lists six slugs each for default,
-     public and private. A tile shows for every audience whose list names
+     _data/home.yml `capability_tiles` lists six slugs each for public and
+     private (the version a visitor sees before choosing). A tile shows for every audience whose list names
      it (data-aud), and --order-<audience> carries its position in that list
      for the CSS `order` rules in shared.css. A capability in no list stays
      off the homepage and lives on what-we-do.html only.
@@ -19,7 +19,7 @@
      (`pages` in _data/capabilities.yml), lifted above the stretched link
      like the proof links. -->
 {%- assign lists = site.data.home.capability_tiles %}
-{%- assign tile_auds = "default,public,private" | split: "," %}
+{%- assign tile_auds = "public,private" | split: "," %}
 <ul class="capability-tiles">
     {%- for cap in site.data.capabilities %}
     {%- assign auds = "" %}{% assign styles = "" %}
