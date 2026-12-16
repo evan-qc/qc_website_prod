@@ -6,7 +6,7 @@ rank: 100
 capabilities: [custom-apps, automation]
 location: "Lowville"
 services: [custom-software, quickbooks, airtable-zapier]
-summary: "Quantify built North Country Handymen a Core Business Platform, one system that runs the whole operation, reclaiming 12 to 15 hours a week and consolidating scattered tools onto a single platform."
+summary: "North Country Handymen got 12 to 15 hours a week back, and the whole operation now runs on one system. We built the Core Business Platform that replaced its scattered tools."
 description: "How Quantify built North Country Handymen a Core Business Platform: automating intake, invoicing, and project tracking, then consolidating the operation onto Airtable. 12 to 15 hours a week reclaimed."
 
 hero_image: "/assets/case-studies/nch-deck.webp"

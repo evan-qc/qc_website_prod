@@ -6,7 +6,7 @@ rank: 50
 capabilities: [custom-apps, automation, dashboards]
 location: "Lowville"
 services: [custom-software, airtable-zapier]
-summary: "We rebuilt 24 disconnected municipal spreadsheets as a single custom Airtable application - a relational data model, a live inspection dashboard, and automations - so a five-person team can manage fire safety inspections across the county from one place."
+summary: "A five-person Lewis County team now runs fire safety inspections for 755 occupancies from one place, instead of 24 disconnected spreadsheets. We rebuilt them as a single custom Airtable application with a live inspection dashboard and automations."
 description: "How Quantify replaced Lewis County Building Codes' 24 municipal spreadsheets with a custom Airtable inspection application - a relational data model, live dashboard, and automations managing 755 occupancies across 568 properties."
 
 hero_image: "/assets/case-studies/lewis-county-building-codes-inspection-app-hero.jpg"

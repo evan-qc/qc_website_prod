@@ -6,7 +6,7 @@ rank: 10
 capabilities: [dashboards]
 location: "Lowville"
 services: []
-summary: "We built a cloud analytics layer on top of Lewis County's existing Tyler ERP, turning 3 to 5 day budget reporting into real-time dashboards for staff and the public."
+summary: "Lewis County department heads went from waiting 3 to 5 days for budget reports to seeing them in real time, and so did the public. We built a cloud analytics layer on top of the Tyler ERP the county already owned."
 description: "How Quantify gave Lewis County Government real-time financial transparency - connecting its Tyler Munis ERP to an Azure data warehouse and Power BI dashboards for staff and citizens, in three months."
 
 hero_image: "/assets/case-studies/lewis-county-financial-transparency-hero.jpg"

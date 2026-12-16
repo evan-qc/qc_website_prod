@@ -1,7 +1,7 @@
 <!-- Audience + analytics. Loaded in <head> on every page.
 
-     1. Audience. Reads the visitor's homepage choice (public / private /
-        none) from localStorage, or from ?audience= on any URL, and sets
+     1. Audience. Reads the visitor's homepage choice (public / private;
+        "none" is an old "Just looking" answer) from localStorage, or from ?audience= on any URL, and sets
         <html data-audience="..."> before the page paints, so the homepage
         never flashes the wrong version. ?audience=public is meant for
         outreach links: it skips the homepage prompt and records the choice.
@@ -12,8 +12,9 @@
 
      Events sent (GA4 event name, parameters):
        audience_prompt_shown                       homepage prompt opened
-       audience_selected   audience, method        popup | popup_skip |
-                                                   popup_dismiss | switcher | link
+       audience_prompt_closed                      prompt closed with no choice
+                                                   (a browser forced Esc through)
+       audience_selected   audience, method        popup | switcher | link
        cta_click           link_text, link_url,    any click to the Let's Talk page
                            page_path,              (except the tracked links below)
                            lead_source_page
