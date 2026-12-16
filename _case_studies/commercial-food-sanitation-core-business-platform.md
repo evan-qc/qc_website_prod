@@ -6,7 +6,7 @@ rank: 5
 capabilities: [custom-apps, dashboards]
 location: ""
 services: [custom-software, airtable-zapier]
-summary: "We replaced Commercial Food Sanitation's fragile, Excel-based scheduling and reporting with a Core Business Platform built in Airtable, giving a global food-safety team one connected system they can run from the plant floor."
+summary: "A global food safety team stopped entering the same information two and three times, and now runs scheduling and reporting from one system on the plant floor. We replaced Commercial Food Sanitation's fragile Excel setup with a Core Business Platform built in Airtable."
 description: "How Quantify replaced Commercial Food Sanitation's six-plus disconnected spreadsheets with a single Airtable Core Business Platform - relational scheduling, automated Outlook sync, and real-time KPI dashboards for a global team of Food Safety Specialists."
 
 hero_image: "/assets/case-studies/commercial-food-sanitation-hero.jpg"

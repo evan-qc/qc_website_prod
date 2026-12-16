@@ -6,7 +6,7 @@ rank: 20
 capabilities: [dashboards]
 location: ""
 services: []
-summary: "We remodeled a county's existing but unusable HMIS data into a BigQuery-and-Tableau analytics platform that surfaces individual client journeys and program-level insight for tackling homelessness."
+summary: "A county can now follow individual client journeys through its homelessness programs and see results program by program, and its legislature uses them to make decisions. We remodeled existing but unusable HMIS data into a BigQuery and Tableau platform."
 description: "How we transformed a North Country county's raw HMIS exports into a homelessness analytics platform on BigQuery, Fivetran, and Tableau, turning isolated incident logs into client narratives and program insight now used in legislative decision-making."
 hero_image: "/assets/case-studies/sankey.jpg"
 hero_image_width: 1673

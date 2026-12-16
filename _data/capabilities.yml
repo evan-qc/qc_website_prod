@@ -8,8 +8,8 @@
 # should stay populated. If a capability has no case study behind it, set
 # `proof_note` instead so the gap is visible rather than papered over.
 #
-# List order is display order on what-we-do.html: Dashboards, Custom
-# Applications, Automation & Integration, FOIL Management, Managed IT,
+# List order is display order on what-we-do.html: Financial & Operations
+# Reporting, Custom Applications, Automation & Integration, FOIL Management, Managed IT,
 # Technology & Security Assessments, Financial Modeling, Grant & Compliance
 # Reporting, Websites & Custom Software. Custom software is new for us, so it
 # stays last until there is a case study behind it.
@@ -39,21 +39,22 @@
 # Pick a study whose front matter `capabilities` includes this tile's slug.
 
 - slug: dashboards
-  short: "Dashboards &amp; Reporting"
-  title: "Dashboards &amp; Reporting"
+  short: "Financial &amp; Operations Reporting"
+  title: "Financial &amp; Operations Reporting"
   aliases: [data-cleanup]
-  tagline: "Numbers your board and your staff can see today, not at month end."
+  tagline: "Know where the money and the hours are going today, not at month end."
   tile_problem: "The board asks a question and the answer takes a week."
-  tile_line: "Numbers your board and staff can see today, not at month end."
+  tile_line: "Budget, margin, and operations numbers your board and staff can see today, not at month end."
   tile_proofs:
     - name: "Lewis County"
       url: "/case-studies/lewis-county-financial-transparency/"
   body: >-
-    Most organizations already collect what they need. The problem is that getting it
-    into a usable form takes someone three days and a stack of exports, so it happens
-    monthly at best and nobody fully trusts the result. We build the pipeline and the
-    reporting layer underneath, so the number is current, the number is right, and
-    there is exactly one of it.
+    Most organizations already collect what they need to run the budget and the
+    operation. The problem is that getting it into a usable form takes someone three
+    days and a stack of exports, so it happens monthly at best and nobody fully trusts
+    the result. We start with the decisions leadership actually makes, then build the
+    pipeline and the reporting underneath, so the number is current, the number is
+    right, and there is exactly one of it.
   body_2: >-
     Often the real work happens before any dashboard exists. Plenty of organizations
     are sitting on years of records in a system that technically holds everything and
@@ -61,9 +62,9 @@
     project, and it is sometimes the most valuable thing we do.
   tools: "Power BI, Tableau, Looker Studio, or whatever you already own."
   proofs:
-    - text: "Lewis County went from three to five day budget reporting to live dashboards for staff and the public."
+    - text: "Lewis County department heads went from waiting three to five days for budget reports to seeing them live, and so did the public."
       url: "/case-studies/lewis-county-financial-transparency/"
-    - text: "We remodeled a county's existing but unusable HMIS data into an analytics platform that surfaces individual client journeys and program-level insight on homelessness."
+    - text: "A county can now follow individual client journeys through its homelessness programs and see results program by program. We remodeled its existing but unusable HMIS data to get there."
       url: "/case-studies/anonymous-county-homelessness-analytics-from-existing-hmis-data/"
 
 - slug: custom-apps
@@ -91,9 +92,9 @@
     of each keeping its own spreadsheet of it.
   tools: "Usually Airtable. Live in weeks."
   proofs:
-    - text: "Lewis County Building Codes replaced 24 disconnected spreadsheets with one inspection application. A five-person team now runs fire safety inspections county-wide from one place."
+    - text: "A five-person Lewis County Building Codes team now runs fire safety inspections county-wide from one place, instead of 24 disconnected spreadsheets."
       url: "/case-studies/lewis-county-building-codes-inspection-app/"
-    - text: "North Country Handymen runs intake, invoicing, and project tracking in one Core Business Platform we built, and got 12 to 15 hours a week back."
+    - text: "North Country Handymen got 12 to 15 hours a week back by running intake, invoicing, and project tracking in one Core Business Platform we built."
       url: "/case-studies/nch-case-study/"
 
 - slug: automation
@@ -120,9 +121,9 @@
     automate the steps that never needed a human. The data moves on its own, and it
     matches on both ends.
   proofs:
-    - text: "We unified the Lewis County Solid Waste Department's scale system, ERP and Excel records into one Azure data warehouse feeding live internal and public dashboards."
+    - text: "Lewis County Solid Waste now sees spending and tonnage side by side, live, for leadership and the public. We joined its scale system, ERP, and Excel records so nobody re-keys them."
       url: "/case-studies/lewis-county-solid-waste-operations-intelligence/"
-    - text: "We replaced Lewis County's manual, Adobe-form resolution process with an automated workflow that drafts, files and tracks every submission, giving 30 departments real-time visibility into where their requests stand."
+    - text: "Lewis County cut hands-on time per resolution by an estimated half, and 30 departments can now see where their requests stand. We replaced a manual, Adobe-form process with a workflow that drafts, files, and tracks every submission."
       url: "/case-studies/lewis-county-legislative-resolution-workflow/"
 
 - slug: foil
@@ -221,7 +222,7 @@
     analysis, and the multi-decade models that authorities and utilities are required
     to defend.
   proofs:
-    - text: "We turned the Development Authority of the North Country's brittle landfill workbook into a 50-year scenario-planning engine its leadership uses together."
+    - text: "The Development Authority of the North Country's CFO, COO, and facility director now plan 50 years out from one shared model, rebuilt from a brittle landfill workbook."
       url: "/case-studies/north-country-landfill-financial-model/"
 
 - slug: grants
@@ -242,7 +243,7 @@
     report is a query instead of a fire drill. It also makes the case: most
     organizations are worse at proving their own value than they are at creating it.
   proofs:
-    - text: "We consolidated 30-plus grant-tracking tables into one relational system and built a public dashboard showing that Lewis County's grant office brings home more than $5M a year."
+    - text: "Lewis County can now show residents and legislators that its grant office brings home more than $5M a year. We consolidated 30-plus grant-tracking tables into one system behind a public dashboard."
       url: "/case-studies/lewis-county-grant-funding-transparency/"
 
 - slug: web

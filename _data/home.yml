@@ -51,9 +51,9 @@ featured_work_private:
 # lists stays off the homepage (it is still on what-we-do.html).
 # ---------------------------------------------------------------------------
 capability_tiles:
-  default: [dashboards, custom-apps, automation, managed-it, modeling, assessments]
-  public: [foil, dashboards, custom-apps, automation, managed-it, grants]
-  private: [custom-apps, automation, dashboards, managed-it, web, modeling]
+  default: [custom-apps, automation, modeling, dashboards, managed-it, assessments]
+  public: [foil, automation, grants, custom-apps, dashboards, managed-it]
+  private: [custom-apps, automation, modeling, dashboards, managed-it, web]
 
 # ---------------------------------------------------------------------------
 # Proof band: three numbers right under the hero, public and private only.

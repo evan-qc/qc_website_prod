@@ -6,7 +6,7 @@ rank: 90
 capabilities: [automation]
 location: "Turin"
 services: [website-design, airtable-zapier]
-summary: "We replaced CCC's manual, email-and-phone rental process with a hands-off automation built on Zapier, Trello, Google Calendar, and Twilio - reclaiming 7.5 hours of admin every month."
+summary: "Christian Community Center got 7.5 hours of admin back every month and stopped forgetting access codes. We replaced its manual, email-and-phone rental process with hands-off automation built on Zapier, Trello, Google Calendar, and Twilio."
 description: "How Christian Community Center in Turin, NY automated its building-rental workflow with Zapier, Trello, and Twilio - saving 7.5 staff hours a month and eliminating forgotten access codes."
 hero_image: "/assets/case-studies/christian-community-center-rental-automation-hero.jpg"
 hero_image_width: 1110
