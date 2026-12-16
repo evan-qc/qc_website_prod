@@ -1,7 +1,7 @@
 ---
 layout: default
-seo_title: "Operations, Finance & IT Help in Lowville and the North Country | Quantify"
-description: "Operations and finance people who also build the technology. We fix the process first, then build the tool, for North Country businesses, nonprofits, and local government."
+seo_title: "IT, Software & Data Help in Lowville and the North Country | Quantify"
+description: "IT support, custom software, websites, and data help for businesses, nonprofits, and local government in Lowville and New York's North Country."
 active_nav: home
 # ProfessionalService structured data (_includes/schema-org.html).
 schema_org: true
@@ -9,7 +9,8 @@ schema_org: true
 {%- assign home = site.data.home -%}
 {%- comment -%}
   Audience versions. The homepage has three: default (first visit, "Just
-  looking", no JavaScript), public, and private. Elements tagged data-aud
+  looking", no JavaScript), public, and private. The hero's default is the
+  private (business) version. Elements tagged data-aud
   show only for the audiences listed, e.g. data-aud="public" or
   data-aud="default public". Untagged elements show for everyone. The
   switching itself is CSS on <html data-audience>, set in
@@ -27,19 +28,13 @@ schema_org: true
 <section class="hero home-hero">
     <div class="hero-content home-hero-grid">
         <div class="home-hero-intro">
-            <div data-aud="default">
-                <span class="eyebrow">New York's North Country</span>
-                <h1>Operations and finance people who also build the technology.</h1>
-                <p class="home-hero-sub">We fix the process first, then build the tool.</p>
-                <p class="lead">Most organizations here can't hire an operations lead, a finance lead, and an IT director full time. We think like all three. We find where the time and money are going, build what fixes it, and stay to keep it running, from Lowville to Watertown and everywhere in between.</p>
-            </div>
             <div data-aud="public">
                 <span class="eyebrow">For counties, towns, authorities, and schools</span>
-                <h1>Imagine your business official was also your IT director.</h1>
+                <h1>Imagine your deputy county administrator was also your IT director.</h1>
                 <p class="home-hero-sub">That's Quantify. We fix the process first, then build the tool.</p>
                 <p class="lead">We think like the people who answer for the budget: where staff hours go, what the auditor will ask, what the board needs to see. Then we build what fixes it, from FOIL and finance reporting to cross-department workflows and IT, and stay to keep it running.</p>
             </div>
-            <div data-aud="private">
+            <div data-aud="default private">
                 <span class="eyebrow">For North Country businesses and nonprofits</span>
                 <h1>Imagine your COO was also your IT guy.</h1>
                 <p class="home-hero-sub">That's Quantify. We fix the process first, then build the tool.</p>

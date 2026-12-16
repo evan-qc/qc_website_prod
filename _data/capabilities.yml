@@ -8,8 +8,8 @@
 # should stay populated. If a capability has no case study behind it, set
 # `proof_note` instead so the gap is visible rather than papered over.
 #
-# List order is display order on what-we-do.html: Financial & Operations
-# Reporting, Custom Applications, Automation & Integration, FOIL Management, Managed IT,
+# List order is display order on what-we-do.html: Dashboards, Custom
+# Applications, Automation & Integration, FOIL Management, Managed IT,
 # Technology & Security Assessments, Financial Modeling, Grant & Compliance
 # Reporting, Websites & Custom Software. Custom software is new for us, so it
 # stays last until there is a case study behind it.
@@ -39,8 +39,8 @@
 # Pick a study whose front matter `capabilities` includes this tile's slug.
 
 - slug: dashboards
-  short: "Financial &amp; Operations Reporting"
-  title: "Financial &amp; Operations Reporting"
+  short: "Dashboards &amp; Reporting"
+  title: "Dashboards &amp; Reporting"
   aliases: [data-cleanup]
   tagline: "Know where the money and the hours are going today, not at month end."
   tile_problem: "The board asks a question and the answer takes a week."
